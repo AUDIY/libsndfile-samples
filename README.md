@@ -55,7 +55,7 @@ This is the list of audio files used with the above samples.
 | 6 |TestSound_96000_24_Stereo.flac|FLAC|2|96000|24|The "FLAC" file with 1000Hz Test tone|
 
 ## License
-Copyright (C) 2025 - 2026 AUDIY.
+Copyright (C) 2025 - 2027 AUDIY.
 
 All rights reserved.
 

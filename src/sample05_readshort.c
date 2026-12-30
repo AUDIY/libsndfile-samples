@@ -1,7 +1,7 @@
 /* sample05_readshort.c */
 
 /*
-** Copyright (C) 2025 - 2026 AUDIY.
+** Copyright (C) 2025 - 2027 AUDIY.
 **
 ** All rights reserved.
 **
